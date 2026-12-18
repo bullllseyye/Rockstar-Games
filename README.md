@@ -1,4 +1,4 @@
-# Rockstar Games — игровой портал
+# Rockstar Games — Каталог Игр
 
 ## Описание проекта
 
