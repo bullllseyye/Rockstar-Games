@@ -52,10 +52,7 @@ Rockstar Games — учебное веб-приложение для просм�
 ## Публикация проекта
 
 GitHub Pages:
-https://aacverity.github.io/GameWorld/
-
-Netlify:
-https://gameworld-hgn9.netlify.app/
+https://bullllseyye.github.io/Rockstar-Games/
 
 ## Тестирование
 
