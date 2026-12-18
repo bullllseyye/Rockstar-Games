@@ -7,8 +7,9 @@ export async function scores() {
 
   const form = document.querySelector('#scoreForm');
   const filters = document.querySelector('#filters');
-  let rows = [];
+  if (!form || !filters) return;
 
+  let rows = [];
   form.hidden = !(demo || user);
 
   function render() {
@@ -63,5 +64,3 @@ export async function scores() {
   filters.oninput = render;
   await refresh();
 }
-
-  
